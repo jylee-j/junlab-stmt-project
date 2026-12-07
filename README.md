@@ -1,7 +1,7 @@
 # junlab-stmt-project
 JUNLAB'S PROJECT 02
 # ⏱️ ESP32 DIY Stackmat Timer
-
+> **[🇰🇷 한국어 설명서 (Korean README)](./README_KR.md)**
 A DIY Stackmat timer for speedcubing and sport stacking built with an **ESP32** (using its built-in capacitive touch sensors) and a **1602 I2C LCD**.
 
 ## ✨ Features
